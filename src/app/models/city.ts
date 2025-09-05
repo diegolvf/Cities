@@ -1,6 +1,6 @@
 export interface City {
     id: number,
-    name: string,
+    city: string,
     population: string,
     country: string,
     state: string
